@@ -1,7 +1,7 @@
 # highrise-mcp-server-by-cdata
 CData's Model Context Protocol (MCP) Server for Highrise
 
-:heavy_exclamation_mark: This project builds a read-only MCP server. For full read, write, update, delete, and action capabilities and a simplified setup, check out our free [CData MCP Server for Highrise (beta)](https://www.cdata.com/download/download.aspx?sku=BHZK-VZK-V&type=beta). 
+:heavy_exclamation_mark: This project builds a read-only MCP server. For full read, write, update, delete, and action capabilities and a simplified setup, check out our free [CData MCP Server for Highrise (beta)](https://www.cdata.com/download/download.aspx?sku=BHZM-VZM-V&type=beta). 
 ## Purpose
 We created this read-only MCP Server to allow LLMs (like Claude Desktop) to query live data Highrise supported by the [CData JDBC Driver for Highrise](https://www.cdata.com/drivers/highrise/jdbc).
 
